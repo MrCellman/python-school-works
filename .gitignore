@@ -1,0 +1,10 @@
+# 忽略根目录下的公共文件和文件夹
+/.venv/
+/.idea/
+/requirments.txt
+
+# 忽略 api测试 项目下的 .env 文件
+/api测试/.env
+
+# 忽略 book_manager 项目下的 config.py 文件
+/book_manager/config.py
